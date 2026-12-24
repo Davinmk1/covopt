@@ -1,0 +1,129 @@
+{
+  "experiment_1_rmt_and_oos_cov": {
+    "n_assets": 80,
+    "t_obs": 240,
+    "q": 0.3333333333333333,
+    "n_trials": 200,
+    "oracle_ann_vol_pct": 5.1136,
+    "representative_spectrum": {
+      "sigma2_fit": 0.65898,
+      "lambda_plus": 1.63957,
+      "n_signals_detected": 5,
+      "top_6_eigenvalues": [
+        12.8353,
+        8.2485,
+        6.7914,
+        5.7009,
+        4.2541,
+        1.3425
+      ]
+    },
+    "mean_signals_detected": 5.0,
+    "oos_ann_vol_pct": {
+      "sample": {
+        "mean": 6.2681,
+        "std": 0.1885
+      },
+      "ledoit_wolf": {
+        "mean": 5.694,
+        "std": 0.0871
+      },
+      "rmt": {
+        "mean": 5.4587,
+        "std": 0.0683
+      },
+      "nco": {
+        "mean": 5.4584,
+        "std": 0.0558
+      }
+    },
+    "relative_frobenius_error": {
+      "sample": {
+        "mean": 0.2729,
+        "std": 0.0169
+      },
+      "ledoit_wolf": {
+        "mean": 0.2539,
+        "std": 0.0164
+      },
+      "rmt": {
+        "mean": 0.2383,
+        "std": 0.0181
+      }
+    },
+    "figure": "C:\\Users\\davin\\.gemini\\antigravity\\scratch\\covopt\\figures\\rmt_and_oos_cov.png"
+  },
+  "experiment_2_ntz_turnover_frontier": {
+    "n_assets": 12,
+    "n_steps": 500,
+    "gamma": 12.0,
+    "w_max": 0.25,
+    "max_gross_leverage": 1.5,
+    "frontier": [
+      {
+        "tc_bps": 0.0,
+        "naive_net_sharpe": 2.8239,
+        "ntz_net_sharpe": 2.8239,
+        "sharpe_gain": 0.0,
+        "naive_daily_turnover": 1.4955,
+        "ntz_daily_turnover": 1.4955,
+        "turnover_reduction_pct": 0.0
+      },
+      {
+        "tc_bps": 2.0,
+        "naive_net_sharpe": 2.1282,
+        "ntz_net_sharpe": 2.5692,
+        "sharpe_gain": 0.441,
+        "naive_daily_turnover": 1.4955,
+        "ntz_daily_turnover": 1.185,
+        "turnover_reduction_pct": 20.76
+      },
+      {
+        "tc_bps": 5.0,
+        "naive_net_sharpe": 1.0837,
+        "ntz_net_sharpe": 2.7104,
+        "sharpe_gain": 1.6267,
+        "naive_daily_turnover": 1.4955,
+        "ntz_daily_turnover": 0.7793,
+        "turnover_reduction_pct": 47.89
+      },
+      {
+        "tc_bps": 8.0,
+        "naive_net_sharpe": 0.0391,
+        "ntz_net_sharpe": 2.7148,
+        "sharpe_gain": 2.6756,
+        "naive_daily_turnover": 1.4955,
+        "ntz_daily_turnover": 0.5104,
+        "turnover_reduction_pct": 65.87
+      },
+      {
+        "tc_bps": 12.0,
+        "naive_net_sharpe": -1.352,
+        "ntz_net_sharpe": 2.5405,
+        "sharpe_gain": 3.8925,
+        "naive_daily_turnover": 1.4955,
+        "ntz_daily_turnover": 0.2797,
+        "turnover_reduction_pct": 81.3
+      },
+      {
+        "tc_bps": 16.0,
+        "naive_net_sharpe": -2.7388,
+        "ntz_net_sharpe": 2.7105,
+        "sharpe_gain": 5.4493,
+        "naive_daily_turnover": 1.4955,
+        "ntz_daily_turnover": 0.1503,
+        "turnover_reduction_pct": 89.95
+      },
+      {
+        "tc_bps": 20.0,
+        "naive_net_sharpe": -4.1187,
+        "ntz_net_sharpe": 1.3689,
+        "sharpe_gain": 5.4877,
+        "naive_daily_turnover": 1.4955,
+        "ntz_daily_turnover": 0.093,
+        "turnover_reduction_pct": 93.78
+      }
+    ],
+    "figure": "C:\\Users\\davin\\.gemini\\antigravity\\scratch\\covopt\\figures\\ntz_turnover_frontier.png"
+  }
+}
